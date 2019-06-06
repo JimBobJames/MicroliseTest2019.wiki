@@ -1,5 +1,3 @@
-# Assumptions
-
 1. There is only one operator
 2. The user stories rely on the operator visual checking for appointment conflicts
 3. Relies on the user uniquely identifying drivers and locations
